@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SplitSoSInterpolationAndTseitinLDLT.split_sos_branch_x_invariance",
+    "SplitSoSInterpolationAndTseitinLDLT.split_sos_feasible_real_interpolant_sound_and_b5_size_bounded",
+    "SplitSoSInterpolationAndTseitinLDLT.monotone_z_split_sos_interpolant_monotone",
+    "SplitSoSInterpolationAndTseitinLDLT.monotone_lower_bound_implies_split_sos_dag_lower_bound",
+    "SplitSoSInterpolationAndTseitinLDLT.b5_let_dag_sharing_preserves_semantics_and_compresses_tree_ops",
+    "SplitSoSInterpolationAndTseitinLDLT.concrete_split_sos_clique_coloring_disjointness_witness",
+    "SplitSoSInterpolationAndTseitinLDLT.k24b_coupled_xy_square_breaks_direct_split_evaluator",
+    "SplitSoSInterpolationAndTseitinLDLT.f2_parity_sum_refutes_odd_charge_tseitin",
+    "SplitSoSInterpolationAndTseitinLDLT.gram_ldlt_and_pseudoexpectation_block_sos_refutation",
+    "SplitSoSInterpolationAndTseitinLDLT.b5_facial_reduced_ldlt_lifts_to_full_basis_with_strict_entry_savings",
+    "SplitSoSInterpolationAndTseitinLDLT.xor4_coupled_4xor_f2_vs_degree2_sos_separation_and_degree4_rescue",
+    "SplitSoSInterpolationAndTseitinLDLT.k4_tseitin_degree2_unprovable_vs_degree4_refuted_sharp_threshold",
+    "SplitSoSInterpolationAndTseitinLDLT.k5_4regular_tseitin_f2_refuted_yet_degree4_sos_unprovable",
+    "SplitSoSInterpolationAndTseitinLDLT.k24b_2_negative_ldlt_pivot_rejected_and_breaks_square_positivity",
+    "SplitSoSInterpolationAndTseitinLDLT.k24b_3_omitted_parity_multiplier_admits_spurious_pseudoexpectation_caught_by_full_ideal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound"
+  ]
+}

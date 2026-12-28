@@ -1,0 +1,17 @@
+name = "formal_split_sos_interpolation_and_tseitin_ldlt"
+version = "0.1.0"
+packages = []
+defaultTargets = ["Challenge", "Solution", "Audit"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

@@ -1,0 +1,172 @@
+version: v0.4
+project:
+  name: "Restricted Split-Gram Sum-of-Squares Feasible Interpolation, Resource-Preserving Let-DAG and Facial-Reduction Compression, and Grigoriev-Schoenebeck Tseitin LDL^T Pseudo-Expectation Separations"
+  description: >-
+    Zero-Mathlib, choice-free pure-Init Lean 4.36.0 formalization proving fifteen unconditional
+    theorems with 0 sorrys (outside Challenge.lean stubs), 0 Classical.choice, 0 native_decide,
+    and 0 Nat.sub ([propext, Quot.sound] only), verified across 7 independent Lean 4 kernels
+    (lean, leanchecker, leanchecker-paranoid, lean4lean, nanoda_bin, con-leche, con-ron):
+    restricted Split-Gram Sum-of-Squares feasible real and monotone circuit interpolation with
+    Let-DAG size preservation, algebraic cross-term obstruction for general coupled SoS squares,
+    Gram facial-reduction compression, and sharp F_2 vs. Degree-2 vs. Degree-4 Sum-of-Squares
+    separations across 4-XOR, K_4 3-regular Tseitin, and all-odd-charge K_5 4-regular Tseitin.
+  authors:
+  - name: Tyler Wildberger
+    orcid: 0009-0004-8896-0539
+    github: TWildberger
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Tyler Wildberger
+    orcid: 0009-0004-8896-0539
+    github: TWildberger
+classification:
+  arxiv:
+  - cs.CC
+  - cs.LO
+  msc2020:
+  - '03F20'
+  - '68Q17'
+  - '14P10'
+  - '68V20'
+sources:
+- title: "Lower Bounds for Propositional Proofs and Independence Results in Bounded Arithmetic"
+  authors:
+  - Pavel Pudlak
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.2307/2275583
+  location: "Journal of Symbolic Logic 62(3) (1997), 981-998"
+  note: >-
+    Introduces real and monotone feasible interpolation for split inequality derivations,
+    extended in Pillar A to restricted Split-Gram Sum-of-Squares Let-DAG refutations and
+    contrasted algebraically against coupled (x_0 - y_0)^2 SoS squares.
+- title: "Linear Lower Bound on Degrees of Positivstellensatz Calculus Proofs for the Parity"
+  authors:
+  - Dima Grigoriev
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.1016/S0304-3975(00)00157-2
+  location: "Theoretical Computer Science 259(1-2) (2001), 613-622"
+  note: >-
+    Establishes Positivstellensatz / Sum-of-Squares degree lower bounds for parity and Tseitin
+    systems over spin variables, instantiated in Pillar B with denominator-cleared LDL^T and
+    facial-reduced vertex-star isometric pseudo-expectations on K_4 and 4-regular K_5.
+- title: "Tight Lower Bounds for Certain Families of Semidefinite Programs"
+  authors:
+  - Grant Schoenebeck
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.1109/FOCS.2008.74
+  location: "Proceedings of the 49th Annual IEEE Symposium on Foundations of Computer Science (FOCS 2008), 593-602"
+  note: >-
+    Characterizes Lasserre / Sum-of-Squares degree thresholds on k-XOR and graph Tseitin systems
+    separated against 1-line F_2 Gaussian parity refutations.
+status:
+  scope: >-
+    Complete choice-free pure-Init Lean 4.36.0 proofs of all fifteen theorems declared in
+    comparator.json (0 sorrys in Solution.lean, 0 Classical.choice, 0 native_decide, 0 Nat.sub).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - Gemini Carbon
+    - GPT-6.3 Astra
+    framework: Google Antigravity
+    tool_setup: >-
+      Under the direction of Tyler Wildberger, exact-rational facial-reduced LDL^T pseudo-expectations
+      and choice-free pure-Init Lean 4.36.0 proofs were synthesized and verified across all 7
+      independent Lean 4 kernels alongside Audit.lean and external file-level negative-mutation
+      rejection checks (K24B_1, K24B_2, K24B_3).
+fidelity:
+  divergences: []
+review:
+  status: >-
+    Reviewed by Tyler Wildberger against Pudlak (1997), Grigoriev (2001), and Schoenebeck (2008),
+    with compile-time Audit.lean verification and 7-kernel replay receipts.
+  reviewers:
+  - Tyler Wildberger
+alignment:
+  namespace: SplitSoSInterpolationAndTseitinLDLT
+  statements:
+  - source: "Private-variable x/y invariance of partitioned Split-SoS refutation branches"
+    lean: SplitSoSInterpolationAndTseitinLDLT.split_sos_branch_x_invariance
+    module: Solution
+    status: proved
+    note: "Proves P_A(0, z) = P_A(x, z) and P_B(0, z) = P_B(y, z) for every SplitSoSRefutation."
+  - source: "Resource-preserving Split-SoS feasible real and threshold interpolant extraction"
+    lean: SplitSoSInterpolationAndTseitinLDLT.split_sos_feasible_real_interpolant_sound_and_b5_size_bounded
+    module: Solution
+    status: proved
+    note: "Extracts LetDAG I(z) with dagOps I <= splitDAGOps pi separating Sat_A (I >= 0) from Sat_B (I <= -refScale < 0)."
+  - source: "Monotone-gate abstract domain soundness for shared-variable Split-SoS interpolants"
+    lean: SplitSoSInterpolationAndTseitinLDLT.monotone_z_split_sos_interpolant_monotone
+    module: Solution
+    status: proved
+    note: "Proves pointwise orthant monotonicity and {0,1}^nz threshold monotonicity whenever validMonotoneDAG = true."
+  - source: "Contrapositive monotone circuit lower-bound transfer to Split-SoS Let-DAG size"
+    lean: SplitSoSInterpolationAndTseitinLDLT.monotone_lower_bound_implies_split_sos_dag_lower_bound
+    module: Solution
+    status: proved
+    note: "Transfers monotone separator LetDAG lower bounds L_mono directly to L_mono <= splitDAGOps pi."
+  - source: "Semantic preservation and exponential compression of Let-DAG sharing vs. unshared expression trees"
+    lean: SplitSoSInterpolationAndTseitinLDLT.b5_let_dag_sharing_preserves_semantics_and_compresses_tree_ops
+    module: Solution
+    status: proved
+    note: "Proves unfoldDAGToTree evaluation equivalence and k+1 shared gates vs. 2^k - 1 tree ops on sharedSquareChain."
+  - source: "Concrete Split-SoS Clique-Cover vs. Coloring-Exclusion monotone interpolant witness"
+    lean: SplitSoSInterpolationAndTseitinLDLT.concrete_split_sos_clique_coloring_disjointness_witness
+    module: Solution
+    status: proved
+    note: "Exhibits inhabited SplitSoSRefutation with square x_0^2, validMonotoneDAG = true, and dagOps I < splitDAGOps pi."
+  - source: "K24B_1 algebraic mixed-difference obstruction breaking split localization on coupled SoS squares"
+    lean: SplitSoSInterpolationAndTseitinLDLT.k24b_coupled_xy_square_breaks_direct_split_evaluator
+    module: Solution
+    status: proved
+    note: "Proves mixedSecondDiff0 (F(x,z)+G(y,z)) = 0 while mixedSecondDiff0 ((x_0 - y_0)^2) = -2 != 0."
+  - source: "Universal 1-line F_2 parity refutation soundness on odd-charge Tseitin and k-XOR systems"
+    lean: SplitSoSInterpolationAndTseitinLDLT.f2_parity_sum_refutes_odd_charge_tseitin
+    module: Solution
+    status: proved
+    note: "Proves validF2LinearRefutationBool soundness and certifies 1-line F_2 refutations on 4-XOR, K_4, and K_5."
+  - source: "Denominator-cleared integer LDL^T square nonnegativity and degree-d SoS pseudo-expectation soundness"
+    lean: SplitSoSInterpolationAndTseitinLDLT.gram_ldlt_and_pseudoexpectation_block_sos_refutation
+    module: Solution
+    status: proved
+    note: "Proves ValidGramLDLT square nonnegativity and choice-free SoSRefutation d axioms -> False."
+  - source: "Gram facial-reduction LDL^T lifting with strict rFace^2 < rRaw^2 matrix footprint compression"
+    lean: SplitSoSInterpolationAndTseitinLDLT.b5_facial_reduced_ldlt_lifts_to_full_basis_with_strict_entry_savings
+    module: Solution
+    status: proved
+    note: "Lifts reduced-face ValidGramLDLT certificates to full raw bases with rFace * rFace < rRaw * rRaw."
+  - source: "4-variable coupled 4-XOR F_2 vs. Degree-2 SoS lower bound vs. Degree-4 SoS refutation trichotomy"
+    lean: SplitSoSInterpolationAndTseitinLDLT.xor4_coupled_4xor_f2_vs_degree2_sos_separation_and_degree4_rescue
+    module: Solution
+    status: proved
+    note: "Proves integer unsatisfiability, degree-2 SoS impossibility, and inhabited degree-4 SoSRefutation."
+  - source: "Exact sharp Degree-2 (unprovable) vs. Degree-4 (refuted) Sum-of-Squares threshold on K_4 Tseitin"
+    lean: SplitSoSInterpolationAndTseitinLDLT.k4_tseitin_degree2_unprovable_vs_degree4_refuted_sharp_threshold
+    module: Solution
+    status: proved
+    note: "Certifies 7x7 correlated LDL^T blocking degree-2 SoS on K_4 alongside explicit 6-term degree-4 refutation."
+  - source: "All-odd-charge 4-regular K_5 Tseitin: 1-line F_2 refutation vs. Degree-4 Sum-of-Squares impossibility"
+    lean: SplitSoSInterpolationAndTseitinLDLT.k5_4regular_tseitin_f2_refuted_yet_degree4_sos_unprovable
+    module: Solution
+    status: proved
+    note: "Proves SoSRefutation 4 k5FullDegree4AndSplitAxioms -> False via 41-slot signed vertex-star isometry."
+  - source: "K24B_2 negative LDL^T pivot rejection and negative square pseudo-expectation witness"
+    lean: SplitSoSInterpolationAndTseitinLDLT.k24b_2_negative_ldlt_pivot_rejected_and_breaks_square_positivity
+    module: Solution
+    status: proved
+    note: "Rejects D_3 = -15 < 0 in validGramLDLTBool/ValidGramLDLT and exhibits E~[(s_0+s_1+s_2)^2] = -3 < 0."
+  - source: "K24B_3 omitted parity multiplier admits spurious pseudo-expectation caught by full-ideal verifier"
+    lean: SplitSoSInterpolationAndTseitinLDLT.k24b_3_omitted_parity_multiplier_admits_spurious_pseudoexpectation_caught_by_full_ideal
+    module: Solution
+    status: proved
+    note: "Contrasts degree-2 SoS refutation of full C_3 against omitted-clause pseudo-expectation rejected by full ideal."
+acknowledgements: >-
+  Lean 4, Comparator, Pavel Pudlak, Jan Krajicek, Dima Grigoriev, and Grant Schoenebeck.
